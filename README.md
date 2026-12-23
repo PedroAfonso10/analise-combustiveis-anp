@@ -37,10 +37,25 @@ Os dados são públicos e disponibilizados pela **Agência Nacional do Petróleo
 - **Bandeira:** postos **bandeirados** praticaram preços médios superiores aos de **bandeira branca** em todos os combustíveis líquidos (ex.: Gasolina Aditivada `R$ 6,82` vs. `R$ 6,61`; Etanol `R$ 4,78` vs. `R$ 4,60`). No GNV, as médias empataram em `R$ 4,54/m³`.
 - **Qualidade e limitações:** não foram encontradas duplicatas nem preços inválidos; os extremos identificados via critério IQR (~0,17% no diesel e ~2,3%–3,0% nos demais) refletem variações regionais reais. A pesquisa semanal da ANP é amostral, portanto a variação no número de revendas pesquisadas por UF deve ser considerada na interpretação das médias.
 
+## Visualizações
+
+### Evolução mensal do preço médio por combustível
+![Evolução mensal do preço médio por combustível](assets/01_evolucao_mensal.png)
+
+### Preço médio por UF vs. média nacional — Gasolina
+![Preço médio por UF vs. média nacional — Gasolina](assets/02_ranking_estados_gasolina.png)
+
+### Distribuição de preços e extremos por produto
+![Distribuição de preços e extremos por produto](assets/03_distribuicao_produtos.png)
+
+### Postos bandeirados vs. bandeira branca
+![Postos bandeirados vs. bandeira branca](assets/04_comparacao_bandeira.png)
+
 ## Estrutura do projeto
 
 ```text
 analise-combustiveis-anp/
+├── assets/                   # Imagens dos gráficos exibidos no README
 ├── data/
 │   ├── raw/                  # CSV original da ANP (intocado)
 │   └── processed/            # Base limpa e validada para análise
